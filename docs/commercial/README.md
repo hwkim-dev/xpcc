@@ -22,6 +22,11 @@ PCCX and product development without promising a fixed allocation.
 | [Commercial tools and services](commercial-track.md) | Altifigence products and services under separate terms. Legacy offering names are planning concepts, not availability claims. |
 | [External funding](capital-track.md) | Sponsorship, service fees and investment must be identified separately with the recipient, purpose and terms disclosed. |
 
+The BYOL synthesis policy lives in
+[byol-synthesis-license-model.md](byol-synthesis-license-model.md). It
+defines the customer-owned Vivado / Quartus license boundary for local,
+isolated VM, and hybrid synthesis flows.
+
 ## Separation matrix
 
 The full role separation lives in
