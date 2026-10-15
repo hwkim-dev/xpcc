@@ -74,6 +74,7 @@ Contribute and verify
    :caption: Introduction
 
    docs/index
+   docs/orientation
    docs/quickstart
    docs/onboarding/getting-started
    docs/Evidence/index
